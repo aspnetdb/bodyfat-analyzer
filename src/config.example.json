@@ -1,0 +1,29 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8765,
+    "open_browser": false
+  },
+  "vision": {
+    "base_url": "https://coding.dashscope.aliyuncs.com/v1",
+    "api_key": "",
+    "models": ["kimi-k2.5", "qwen3.6-plus", "qwen3.7-plus"],
+    "timeout": 120,
+    "max_image_side": 1800,
+    "jpeg_quality": 88,
+    "max_tokens": 2500,
+    "temperature": 0
+  },
+  "app": {
+    "max_upload_mb": 25,
+    "cleanup_days": 0,
+    "carb_cycle_start": ""
+  },
+  "oss": {
+    "enabled": false,
+    "bucket": "",
+    "endpoint": "",
+    "prefix": "",
+    "profile": ""
+  }
+}
